@@ -1,4 +1,4 @@
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 # IMG-6: take Debian's fixes at each build, not when the base image is republished.
 RUN apt-get update && apt-get upgrade -y --no-install-recommends && rm -rf /var/lib/apt/lists/*
 # Astral stopped updating uv:python3.12-bookworm-slim on 2026-02-04, so a
